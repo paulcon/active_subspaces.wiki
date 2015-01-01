@@ -1,4 +1,4 @@
-# Active Subspaces TODO
+# TODO
 
 **GP**
 * Optimize gp code: Do Cholesky once and use for solves.
