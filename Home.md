@@ -4,6 +4,7 @@
 * Sample from active variables
 
 **Tests**
+* Coverage of utilities
 * Convergence of response surface
 * Convergence of integration
 
