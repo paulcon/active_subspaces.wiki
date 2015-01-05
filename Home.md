@@ -2,6 +2,7 @@
 
 **Utilities**
 * Sample from active variables
+* Polynomial regression return gradient and Hessian
 
 **Tests**
 * Coverage of utilities
