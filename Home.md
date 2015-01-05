@@ -3,6 +3,10 @@
 **Utilities**
 * Sample from active variables
 
+**Tests**
+* Convergence of response surface
+* Convergence of integration
+
 **Tutorials**
 * Quick check with given data, simple response surface
 * Construct response surface, bounded and unbounded domain
