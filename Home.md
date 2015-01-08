@@ -2,11 +2,6 @@
 
 **Classes**
 * Zonotopes: design, sample active variable, equations for convex hull
-* Normalizer: normalize, unnormalize
-
-**Utilities**
-* Sample from active variables
-* Polynomial regression return gradient and Hessian
 
 **Tests**
 * Coverage of utilities
