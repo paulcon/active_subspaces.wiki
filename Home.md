@@ -11,10 +11,8 @@ How do you regression test the response surfaces? Right now it seems like the gr
 * Finite difference check of gradient
 * Exact solutions for regression polynomials, i.e., polynomials
 
-**Tutorials**
-* Quick check with given data, simple response surface
-
 **Tutorials (DONE)**
 * 10-d quadratic on hypercube, 1-d active subspace response surface and integration
 * 10-d quadratic on hypercube, 2-d active subspace response surface and integration
 * 10-d quadratic on hypercube, 2-d active subspace optimization on zonotope 
+* Quick check with given data, simple response surface
