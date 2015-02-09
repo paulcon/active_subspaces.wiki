@@ -7,6 +7,10 @@
 * Generating html from pydoc
     `pydoc -w modulename`
 * doctest for ensuring that examples run
+` 
+>>> function(inputs)
+outputs
+`
 * test-driven dev---a test for each function we write.
 
 # TODO
