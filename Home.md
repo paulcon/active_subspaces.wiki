@@ -12,6 +12,7 @@
 outputs
 `
 * test-driven dev---a test for each function we write.
+* check where to put test data. for now: active_subspaces/tests/data
 
 ## Python unittest
 
