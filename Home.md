@@ -1,3 +1,7 @@
+# LES' VISIT
+
+* Do something about linear program solver. Create a generic interface with Gurobi as one implementation. (Chris, why is your software so expensive!?)
+
 # TODO
 
 **Classes**
