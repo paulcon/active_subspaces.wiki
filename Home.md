@@ -17,25 +17,6 @@ outputs
 
 <https://docs.python.org/2/library/unittest.html>
 
-mymodule.py
-
-`
-def myfun(input):
-
-    return output
-
-`
-
-test_mymodule.py
-
-`
-def test_myfun():
-
-    np.load('test_myfun.npz')
-
-    self.assert(myfun(input) is output)
-
-`
 
 # TODO
 
