@@ -2,6 +2,10 @@
 
 * Do something about linear program solver. Create a generic interface with Gurobi as one implementation. (Chris, why is your software so expensive!?)
 * Doc strings for pydoc
+* Running pydoc
+    pydoc modulename
+* Generating html from pydoc
+    pydoc -w modulename
 * doctest for ensuring that examples run
 * test-driven dev---a test for each function we write.
 
