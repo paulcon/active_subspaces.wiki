@@ -1,7 +1,7 @@
 # LES' VISIT
 
 * Do something about linear program solver. Create a generic interface with Gurobi as one implementation. (Chris, why is your software so expensive!?)
-* Doc strings for pydoc `""" put things in these triple quotes"""`
+* Doc strings for pydoc `""" put things in these triple quotes """`
 * Running pydoc
     `pydoc modulename`
 * Generating html from pydoc
