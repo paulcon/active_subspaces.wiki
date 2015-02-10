@@ -23,16 +23,16 @@ outputs
 
 * merge maps and domains
 
-**Tests**
-* respsurf.py: GaussianProcess and PolynomialRegression
+**File structure & classes**
+* base.py: ActiveSubspaceModel, classes and methods for quick model development
+* gradients.py: methods to compute / approximate gradients
+* subspaces.py: Subspaces, include ideas for choosing number of active vars
 * plotters.py: 
-* domains.py: merge with maps.py first
-* subspaces.py:
-* gradients.py: ways to compute / approximate gradients
-* utils.py:
-* base.py: classes for quick model development
+* domains.py: merge with maps.py first, ActiveVariableDomain, ActiveVariableMap
+* respsurf.py: GaussianProcess, PolynomialRegression
 * lpsolvers.py:
 * gaussquad.py: rename to quadrature.py
+* utils.py: SimulationRunner, GradientRunner
 
 How do you regression test the response surfaces? Right now it seems like the gradient of the Gaussian process is off. I need to check:
 * Convergence 
