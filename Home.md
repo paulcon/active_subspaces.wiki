@@ -21,11 +21,20 @@ outputs
 
 # TODO
 
-**Classes**
-* Zonotopes: design, sample active variable, equations for convex hull
+* merge maps and domains
 
 **Tests**
-* Coverage of utilities
+* respsurf.py: GaussianProcess and PolynomialRegression
+* plotters.py: 
+* domains.py: merge with maps.py first
+* subspaces.py:
+* gradients.py:
+* utils.py:
+* base.py:
+* lpsolvers.py:
+* gaussquad.py
+
+
 
 How do you regression test the response surfaces? Right now it seems like the gradient of the Gaussian process is off. I need to check:
 * Convergence 
