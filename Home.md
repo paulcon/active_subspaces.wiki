@@ -34,8 +34,6 @@ outputs
 * lpsolvers.py:
 * gaussquad.py: rename to quadrature.py
 
-
-
 How do you regression test the response surfaces? Right now it seems like the gradient of the Gaussian process is off. I need to check:
 * Convergence 
 * Finite difference check of gradient
