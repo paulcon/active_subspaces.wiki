@@ -28,11 +28,11 @@ outputs
 * plotters.py: 
 * domains.py: merge with maps.py first
 * subspaces.py:
-* gradients.py:
+* gradients.py: ways to compute / approximate gradients
 * utils.py:
-* base.py:
+* base.py: classes for quick model development
 * lpsolvers.py:
-* gaussquad.py
+* gaussquad.py: rename to quadrature.py
 
 
 
