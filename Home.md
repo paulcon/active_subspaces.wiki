@@ -21,18 +21,23 @@ outputs
 
 # TODO
 
-* merge maps and domains
-
 **File structure & classes**
 * base.py: ActiveSubspaceModel, classes and methods for quick model development
 * gradients.py: methods to compute / approximate gradients
 * subspaces.py: Subspaces, include ideas for choosing number of active vars
-* plotters.py: 
 * domains.py: merge with maps.py first, ActiveVariableDomain, ActiveVariableMap
-* respsurf.py: GaussianProcess, PolynomialRegression
-* lpsolvers.py:
-* gaussquad.py: rename to quadrature.py
-* utils.py: SimulationRunner, GradientRunner
+* as_integrals.py: integration routines
+* as_response_surfaces.py: response surface routines
+* as_optimizers.py: some tools for optimizing with active subspace
+* utils directory
+** plotters.py: plotting functions
+** response_surfaces.py: GaussianProcess, PolynomialRegression
+** quadrature.py: right now just gauss-hermite quadrature
+** utils.py: SimulationRunner, GradientRunner
+* qp_solvers
+** qp_solver.py: i need to do a pure scipy implementation
+** gurobi_solver.py
+
 
 How do you regression test the response surfaces? Right now it seems like the gradient of the Gaussian process is off. I need to check:
 * Convergence 
