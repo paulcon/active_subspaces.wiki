@@ -3,7 +3,6 @@ I want to have tests for every function!
 
 ## Todo
 * active_subspaces.qp_solvers.gurobi_solver
-* active_subspaces.qp_solvers.cvxopt_solver
 * active_subspaces.qp_solvers.qp_solver
 * active_subspaces.domains
 * active_subspaces.as_response_surfaces
