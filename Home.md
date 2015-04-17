@@ -1,4 +1,27 @@
-# LES' VISIT
+# TESTS
+I want to have tests for every function!
+
+## Todo
+* active_subspaces.utils.plotters
+* active_subspaces.utils.utils
+* active_subspaces.qp_solvers.gurobi_solver
+* active_subspaces.qp_solvers.cvxopt_solver
+* active_subspaces.qp_solvers.qp_solver
+* active_subspaces.domains
+* active_subspaces.as_response_surfaces
+* active_subspaces.as_integrals
+* active_subspaces.as_optimizers
+* active_subspaces.base
+
+## Completed
+* test_simrunners.py, active_subspaces.utils.simrunners (3/31/15)
+* test_designs.py, active_subspaces.utils.designs (3/29/15)
+* test_gradients.py, active_subspaces.gradients (3/29/15)
+* test_response_surfaces.py, active_subspaces.utils.response_surfaces (3/10/15)
+* test_subspaces.py, active_subspaces.subspaces (3/9/15)
+* test_quadrature.py, active_subspaces.utils.quadrature (3/8/15)
+
+## LES' VISIT
 
 * Do something about linear program solver. Create a generic interface with Gurobi as one implementation. (Chris, why is your software so expensive!?)
 * Doc strings for pydoc `""" put things in these triple quotes """`
