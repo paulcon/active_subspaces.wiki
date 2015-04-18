@@ -10,6 +10,7 @@ I want to have tests for every function!
 * active_subspaces.base
 
 ## Completed
+* test_subspaces.py, active_subspaces.subspaces (4/18/15)
 * test_qp_solver.py, active_subspaces.utils.qp_solver (4/18/15)
 * test_utils.py, active_subspaces.utils.utils (4/17/15)
 * test_plotters.py, active_subspaces.utils.plotters (4/17/15)
@@ -17,7 +18,6 @@ I want to have tests for every function!
 * test_designs.py, active_subspaces.utils.designs (3/29/15)
 * test_gradients.py, active_subspaces.gradients (3/29/15)
 * test_response_surfaces.py, active_subspaces.utils.response_surfaces (3/10/15)
-* test_subspaces.py, active_subspaces.subspaces (3/9/15)
 * test_quadrature.py, active_subspaces.utils.quadrature (3/8/15)
 
 ## LES' VISIT
