@@ -2,7 +2,6 @@
 I want to have tests for every function!
 
 ## Todo
-* active_subspaces.domains
 * active_subspaces.as_response_surfaces
 * active_subspaces.as_integrals
 * active_subspaces.as_optimizers
@@ -10,6 +9,7 @@ I want to have tests for every function!
 * active_subspaces.base
 
 ## Completed
+* test_domains.py, active_subspaces.domains (4/18/15)
 * test_subspaces.py, active_subspaces.subspaces (4/18/15)
 * test_qp_solver.py, active_subspaces.utils.qp_solver (4/18/15)
 * test_utils.py, active_subspaces.utils.utils (4/17/15)
