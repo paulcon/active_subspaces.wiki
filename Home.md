@@ -2,7 +2,6 @@
 I want to have tests for every function!
 
 ## Todo
-* active_subspaces.as_response_surfaces
 * active_subspaces.as_integrals
 * active_subspaces.as_optimizers
 * active_subspaces.sdr
