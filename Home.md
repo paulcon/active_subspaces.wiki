@@ -9,6 +9,7 @@ I want to have tests for every function!
 * active_subspaces.base
 
 ## Completed
+* test_as_response_surfaces.py, active_subspaces.as_response_surfaces (4/19/15)
 * test_domains.py, active_subspaces.domains (4/18/15)
 * test_subspaces.py, active_subspaces.subspaces (4/18/15)
 * test_qp_solver.py, active_subspaces.utils.qp_solver (4/18/15)
