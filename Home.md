@@ -2,10 +2,10 @@
 I want to have tests for every function!
 
 ## Todo
-* active_subspaces.base
 * active_subspaces.sdr
 
 ## Completed
+* test_base.py, active_subspaces.base (4/19/15)
 * test_as_optimizers.py, active_subspaces.as_optimizers (4/19/15)
 * test_as_integrals.py, active_subspaces.as_integrals (4/19/15)
 * test_as_response_surfaces.py, active_subspaces.as_response_surfaces (4/19/15)
