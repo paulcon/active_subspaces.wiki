@@ -1,10 +1,8 @@
 # TESTS
 I want to have tests for every function!
 
-## Todo
-* active_subspaces.sdr
-
 ## Completed
+* test_sdr.py, active_subspaces.sdr (4/21/15)
 * test_base.py, active_subspaces.base (4/19/15)
 * test_as_optimizers.py, active_subspaces.as_optimizers (4/19/15)
 * test_as_integrals.py, active_subspaces.as_integrals (4/19/15)
