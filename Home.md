@@ -38,35 +38,7 @@ outputs
 
 <https://docs.python.org/2/library/unittest.html>
 
-
-# TODO
-
-**File structure & classes**
-* base.py: ActiveSubspaceModel, classes and methods for quick model development
-* gradients.py: methods to compute / approximate gradients
-* subspaces.py: Subspaces, include ideas for choosing number of active vars
-* domains.py: merge with maps.py first, ActiveVariableDomain, ActiveVariableMap
-* as_integrals.py: integration routines
-* as_response_surfaces.py: response surface routines
-* as_optimizers.py: some tools for optimizing with active subspace
-
-**utils directory**
-* plotters.py: plotting functions
-* response_surfaces.py: GaussianProcess, PolynomialRegression
-* quadrature.py: right now just gauss-hermite quadrature
-* utils.py: SimulationRunner, GradientRunner
-
-**qp_solvers directory**
-* qp_solver.py: i need to do a pure scipy implementation
-* gurobi_solver.py
-
-
-How do you regression test the response surfaces? Right now it seems like the gradient of the Gaussian process is off. I need to check:
-* Convergence 
-* Finite difference check of gradient
-* Exact solutions for regression polynomials, i.e., polynomials
-
-**Tutorials (DONE)**
+**Tutorials (REDO)**
 * 10-d quadratic on hypercube, 1-d active subspace response surface and integration
 * 10-d quadratic on hypercube, 2-d active subspace response surface and integration
 * 10-d quadratic on hypercube, 2-d active subspace optimization on zonotope 
