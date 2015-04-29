@@ -1,3 +1,27 @@
+## Documentation to do
+* utils.simrunners.py
+* utils.plotters.py
+* utils.utils.py
+* utils.response_surfaces.py
+* utils.designs.py
+* utils.qp_solver.py
+* gradients.py
+* subspaces.py
+* domains.py
+* as_response_surfaces.py
+* as_integrals.py
+* as_optimizers.py
+* sdr.py
+* base.py
+
+### Completed
+* utils.quadrature.py
+
+## Tutorials
+* (TODO) bounded variables, given data 
+* unbounded variables, given interface and gradient interface
+* bounded variables, given interface and gradient interface
+
 ## Completed tests
 * test_sdr.py, active_subspaces.sdr (4/21/15)
 * test_base.py, active_subspaces.base (4/19/15)
@@ -14,8 +38,3 @@
 * test_gradients.py, active_subspaces.gradients (3/29/15)
 * test_response_surfaces.py, active_subspaces.utils.response_surfaces (3/10/15)
 * test_quadrature.py, active_subspaces.utils.quadrature (3/8/15)
-
-## Tutorials
-* (TODO) bounded variables, given data 
-* unbounded variables, given interface and gradient interface
-* bounded variables, given interface and gradient interface
