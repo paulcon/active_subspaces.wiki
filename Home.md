@@ -15,12 +15,14 @@
 * base.py
 
 ### Completed
-* utils.quadrature.py
+* utils.quadrature.py (4/26/15)
 
 ## Tutorials
-* (TODO) bounded variables, given data 
-* unbounded variables, given interface and gradient interface
-* bounded variables, given interface and gradient interface
+* bounded variables, given data 
+
+### Completed
+* unbounded variables, given interface and gradient interface (4/26/15)
+* bounded variables, given interface and gradient interface (4/26/15)
 
 ## Completed tests
 * test_sdr.py, active_subspaces.sdr (4/21/15)
