@@ -16,7 +16,6 @@
 * test_quadrature.py, active_subspaces.utils.quadrature (3/8/15)
 
 ## Tutorials
-* 10-d quadratic on hypercube, 1-d active subspace response surface and integration
-* 10-d quadratic on hypercube, 2-d active subspace response surface and integration
-* 10-d quadratic on hypercube, 2-d active subspace optimization on zonotope 
-* Quick check with given data, simple response surface
+* (TODO) bounded variables, given data 
+* unbounded variables, given interface and gradient interface
+* bounded variables, given interface and gradient interface
