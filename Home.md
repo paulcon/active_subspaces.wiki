@@ -1,7 +1,7 @@
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
 * utils.simrunners.py (5/2/15)
-* utils.plotters.py
+* utils.plotters.py (5/2/15)
 * utils.utils.py
 * utils.response_surfaces.py
 * utils.designs.py
