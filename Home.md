@@ -1,3 +1,6 @@
+## TODO
+* Check given inputs against an object's dimensions, m and n.
+
 ## REFACTORING
 * utils.utils -> utils.misc
 * as_optimizers -> optimizers
