@@ -1,3 +1,9 @@
+## REFACTORING
+* utils.utils -> utils.misc
+* as_optimizers -> optimizers
+* as_integrals -> integrals
+* as_response_surfaces -> response_surfaces
+
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
 * utils.simrunners.py (5/2/15)
