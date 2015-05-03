@@ -6,6 +6,8 @@
 * as_optimizers -> optimizers
 * as_integrals -> integrals
 * as_response_surfaces -> response_surfaces
+* GaussianProcess -> RadialBasisApproximation
+* PolynomialRegression -> PolynomialApproximation
 
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
