@@ -15,7 +15,7 @@
 * utils.plotters.py (5/2/15)
 * utils.utils.py (5/2/15)
 * utils.response_surfaces.py (5/3/15)
-* utils.designs.py
+* utils.designs.py (5/3/15)
 * utils.qp_solver.py
 * gradients.py
 * subspaces.py
