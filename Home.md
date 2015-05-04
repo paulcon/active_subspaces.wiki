@@ -19,7 +19,7 @@
 * utils.qp_solver.py (5/3/15)
 * gradients.py (5/4/15)
 * subspaces.py (5/4//15)
-* domains.py
+* domains.py (5/4/15)
 * as_response_surfaces.py
 * as_integrals.py
 * as_optimizers.py
