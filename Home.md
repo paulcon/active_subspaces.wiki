@@ -1,28 +1,20 @@
 ## TODO
 * Check given inputs against an object's dimensions, m and n.
 
-## REFACTORING
-* GaussianProcess -> RadialBasisApproximation (5/3/15)
-* PolynomialRegression -> PolynomialApproximation (5/3/15)
-* utils.utils -> utils.misc
-* as_optimizers -> optimizers
-* as_integrals -> integrals
-* as_response_surfaces -> response_surfaces
-
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
 * utils.simrunners.py (5/2/15)
 * utils.plotters.py (5/2/15)
-* utils.utils.py (5/2/15)
+* utils.misc.py (5/2/15)
 * utils.response_surfaces.py (5/3/15)
 * utils.designs.py (5/3/15)
 * utils.qp_solver.py (5/3/15)
 * gradients.py (5/4/15)
 * subspaces.py (5/4//15)
 * domains.py (5/4/15)
-* as_response_surfaces.py
-* as_integrals.py
-* as_optimizers.py
+* response_surfaces.py
+* integrals.py
+* optimizers.py
 * sdr.py
 * base.py
 
@@ -30,6 +22,14 @@
 * interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (4/26/15)
 * interface_bounded.ipynb, bounded variables, given interface and gradient interface (4/26/15)
 * bounded variables, given data 
+
+## REFACTORING
+* GaussianProcess -> RadialBasisApproximation (5/3/15)
+* PolynomialRegression -> PolynomialApproximation (5/3/15)
+* utils.utils -> utils.misc (5/4/15)
+* as_optimizers -> optimizers (5/4/15)
+* as_integrals -> integrals (5/4/15)
+* as_response_surfaces -> response_surfaces (5/4/15)
 
 ## TESTS
 * test_sdr.py, sdr (4/21/15)
