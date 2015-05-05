@@ -3,6 +3,7 @@ It's so close to releasable...
 ## TODO
 * Check given inputs against an object's dimensions, m and n.
 * Refactor tutorials
+* Need to do something about all the test data. Many of the tests will fail if user does not have Gurobi due to outputs not being exactly equal.
 
 ## TUTORIALS
 * interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (REFACTOR)
