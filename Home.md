@@ -2,6 +2,12 @@ It's so close to releasable...
 
 ## TODO
 * Check given inputs against an object's dimensions, m and n.
+* Refactor tutorials
+
+## TUTORIALS
+* interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (REFACTOR)
+* interface_bounded.ipynb, bounded variables, given interface and gradient interface (REFACTOR)
+* bounded variables, given data 
 
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
@@ -19,11 +25,6 @@ It's so close to releasable...
 * optimizers.py (5/4/15)
 * sdr.py (5/4/15)
 * base.py (5/4/15)
-
-## TUTORIALS
-* interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (4/26/15)
-* interface_bounded.ipynb, bounded variables, given interface and gradient interface (4/26/15)
-* bounded variables, given data 
 
 ## REFACTORING
 * GaussianProcess -> RadialBasisApproximation (5/3/15)
