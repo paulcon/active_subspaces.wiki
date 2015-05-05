@@ -14,7 +14,7 @@
 * domains.py (5/4/15)
 * response_surfaces.py (5/4/15)
 * integrals.py (5/4/15)
-* optimizers.py
+* optimizers.py (5/4/15)
 * sdr.py
 * base.py
 
