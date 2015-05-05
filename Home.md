@@ -13,7 +13,7 @@
 * subspaces.py (5/4//15)
 * domains.py (5/4/15)
 * response_surfaces.py (5/4/15)
-* integrals.py
+* integrals.py (5/4/15)
 * optimizers.py
 * sdr.py
 * base.py
