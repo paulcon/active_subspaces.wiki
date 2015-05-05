@@ -17,8 +17,8 @@ It's so close to releasable...
 * response_surfaces.py (5/4/15)
 * integrals.py (5/4/15)
 * optimizers.py (5/4/15)
-* sdr.py
-* base.py
+* sdr.py (5/4/15)
+* base.py (5/4/15)
 
 ## TUTORIALS
 * interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (4/26/15)
