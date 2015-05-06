@@ -2,13 +2,12 @@ It's so close to releasable...
 
 ## TODO
 * Check given inputs against an object's dimensions, m and n.
-* Refactor tutorials
 * Need to do something about all the test data. Many of the tests will fail if user does not have Gurobi due to outputs not being exactly equal.
 
 ## TUTORIALS
-* interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (REFACTOR)
-* interface_bounded.ipynb, bounded variables, given interface and gradient interface (REFACTOR)
-* bounded variables, given data 
+* interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (5/5/15)
+* interface_bounded.ipynb, bounded variables, given interface and gradient interface (5/5/15)
+* bounded variables, given data (5/5/15)
 
 ## DOCUMENTATION
 * utils.quadrature.py (4/26/15)
