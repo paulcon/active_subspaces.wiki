@@ -3,6 +3,7 @@ It's so close to releasable...
 ## TODO
 * Check given inputs against an object's dimensions, m and n.
 * Need to do something about all the test data. Many of the tests will fail if user does not have Gurobi due to outputs not being exactly equal.
+* Logging. Still exploring the problem space. It would be useful to write some logs. [logging tutorial](https://docs.python.org/2/howto/logging.html)
 
 ## TUTORIALS
 * interface_unbounded.ipynb, unbounded variables, given interface and gradient interface (5/5/15)
