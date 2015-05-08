@@ -6,7 +6,7 @@ It's so close to releasable...
 
 ## LOGGING
 * utils.quadrature.py (5/8/15)
-* utils.plotters.py
+* utils.plotters.py (N/A)
 * utils.simrunners.py
 * utils.qp_solver.py
 * utils.misc.py
