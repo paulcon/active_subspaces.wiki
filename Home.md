@@ -4,7 +4,7 @@ It's so close to releasable...
 * Check given inputs against an object's dimensions, m and n.
 * Need to do something about all the test data. Many of the tests will fail if user does not have Gurobi due to outputs not being exactly equal.
 
-## LOGGING
+## LOGGING / TIMING
 * utils.quadrature.py (5/8/15)
 * utils.plotters.py (N/A)
 * utils.simrunners.py
