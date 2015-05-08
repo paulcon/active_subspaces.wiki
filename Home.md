@@ -5,7 +5,7 @@ It's so close to releasable...
 * Need to do something about all the test data. Many of the tests will fail if user does not have Gurobi due to outputs not being exactly equal.
 
 ## LOGGING
-* utils.quadrature.py
+* utils.quadrature.py (5/8/15)
 * utils.plotters.py
 * utils.simrunners.py
 * utils.qp_solver.py
