@@ -15,7 +15,7 @@ It's so close to releasable...
 * gradients.py (5/9/15)
 * subspaces.py (5/9/15)
 * domains.py (5/9/15)
-* response_surfaces.py
+* response_surfaces.py (N/A)
 * integrals.py
 * optimizers.py
 * sdr.py
