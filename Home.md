@@ -8,7 +8,7 @@ It's so close to releasable...
 * utils.quadrature.py (5/8/15)
 * utils.plotters.py (N/A)
 * utils.simrunners.py (5/8/15)
-* utils.qp_solver.py
+* utils.qp_solver.py (5/9/15)
 * utils.misc.py
 * utils.designs.py
 * utils.response_surfaces.py
