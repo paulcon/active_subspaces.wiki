@@ -11,7 +11,7 @@ It's so close to releasable...
 * utils.qp_solver.py (5/9/15)
 * utils.misc.py (5/9/15)
 * utils.designs.py (5/9/15)
-* utils.response_surfaces.py
+* utils.response_surfaces.py (5/9/15)
 * gradients.py
 * subspaces.py
 * domains.py
