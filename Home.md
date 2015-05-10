@@ -12,8 +12,8 @@ It's so close to releasable...
 * utils.misc.py (5/9/15)
 * utils.designs.py (5/9/15)
 * utils.response_surfaces.py (5/9/15)
-* gradients.py
-* subspaces.py
+* gradients.py (5/9/15)
+* subspaces.py 
 * domains.py
 * response_surfaces.py
 * integrals.py
