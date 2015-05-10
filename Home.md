@@ -10,7 +10,7 @@ It's so close to releasable...
 * utils.simrunners.py (5/8/15)
 * utils.qp_solver.py (5/9/15)
 * utils.misc.py (5/9/15)
-* utils.designs.py
+* utils.designs.py (5/9/15)
 * utils.response_surfaces.py
 * gradients.py
 * subspaces.py
