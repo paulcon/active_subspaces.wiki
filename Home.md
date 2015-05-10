@@ -9,7 +9,7 @@ It's so close to releasable...
 * utils.plotters.py (N/A)
 * utils.simrunners.py (5/8/15)
 * utils.qp_solver.py (5/9/15)
-* utils.misc.py
+* utils.misc.py (5/9/15)
 * utils.designs.py
 * utils.response_surfaces.py
 * gradients.py
